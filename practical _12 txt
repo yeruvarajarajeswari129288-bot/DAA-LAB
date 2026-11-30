@@ -1,0 +1,13 @@
+Summary:
+The Travelling Salesman Problem (TSP) is a well-known optimization problem used to find the shortest possible route for a salesman who needs to visit a given set of cities exactly once and return to the starting city.
+In this program, the problem is implemented using Python with the brute-force approach. 
+The algorithm generates all possible routes using permutations and calculates the total travelling cost for each route.
+It then compares the costs and selects the route with the minimum travelling distance. 
+This method helps us understand how different routes can be evaluated to obtain an optimal solution. 
+The time complexity of the brute-force approach is O(n!), as it checks all possible arrangements of cities.
+Conclusion:
+Thus, the Travelling Salesman Problem is successfully implemented using Python programming.
+The program finds the minimum travelling cost and displays the optimal route by checking all possible paths between the given cities.
+Through this implementation, we can understand the importance of optimization techniques in solving real-world problems. 
+The Travelling Salesman Problem is useful in various applications such as delivery services, transportation planning, logistics management, and route optimization.
+Although the brute-force method provides an optimal solution, its execution time increases significantly as the number of cities grows.
