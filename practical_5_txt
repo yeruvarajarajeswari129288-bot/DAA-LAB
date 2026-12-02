@@ -1,0 +1,9 @@
+Summary:
+The 0/1 Knapsack Problem was successfully implemented using the Dynamic Programming technique in Python. 
+The program takes the number of items, their weights, values, and the maximum capacity of the knapsack as input.
+It uses a dynamic programming table to store intermediate results and avoids repeated calculations. 
+Based on the given inputs, the algorithm selects the best combination of items to achieve the maximum possible profit without exceeding the knapsack capacity.
+Conclusion:
+Thus, the 0/1 Knapsack Problem was successfully executed using Dynamic Programming in Python.
+The program efficiently determines the maximum profit by considering each item either once or not at all. 
+This method provides an optimal solution for the given problem and demonstrates how Dynamic Programming can solve optimization problems by breaking them into smaller subproblems.
